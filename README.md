@@ -2,4 +2,4 @@
 
 Учебный проект по вёрстке и анимации.
 
-Сайт: https://github.com/Fijes-hue/zakrivayuschiy-teg-ad
+Сайт: https://fijes-hue.github.io/zakrivayuschiy-teg-ad/
